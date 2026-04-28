@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.DS_Store
+
+# Reports
+reports/*
+!reports/example-interview-report.md
